@@ -28,3 +28,5 @@ work in the open.
    playbook.
 
 More skills will be added over time.
+
+Licensed under the MIT License — see LICENSE.
