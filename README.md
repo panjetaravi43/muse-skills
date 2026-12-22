@@ -29,4 +29,23 @@ work in the open.
 
 More skills will be added over time.
 
+## Where this skill is listed
+
+- **GitHub** (this repo, the source): https://github.com/panjetaravi43/muse-skills
+- **Agensi** (free listing, live): https://www.agensi.io/skills/instagram-virality-research
+- **agentskill.sh** (live): https://agentskill.sh/@panjetaravi43/instagram-virality-research
+- **museskills.dev** (submitted, awaiting review): https://github.com/jongouveia/muse-skills/issues/128
+
+A premium pack with worked examples, hook templates and a weekly
+checklist is prepared and coming soon. It is not for sale yet — this
+page will link it when a paid listing actually goes live. The free
+skill above stays free either way.
+
+## About
+
+Skills by panjetaravi43 — practical playbooks for Muse agents,
+starting with Instagram virality research: learning hooks from reels
+that genuinely beat their own account's average, not from follower
+counts.
+
 Licensed under the MIT License — see LICENSE.
