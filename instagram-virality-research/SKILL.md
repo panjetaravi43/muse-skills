@@ -1,3 +1,8 @@
+---
+name: instagram-virality-research
+description: Rank Instagram reels by outlier ratio against each account's own median views, so you learn hooks from real hits instead of copying big-account flops.
+---
+
 # Instagram Virality Research
 
 ## Why views alone mislead
